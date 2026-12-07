@@ -44,12 +44,10 @@ GitHub Pages builds and publishes this learning-only site through `.github/workf
 To reproduce the Pages build, set `GITHUB_PAGES=true` and run `pnpm build`. The publishable output is `out/`.
 
 
-## Usage analytics
+## Cookie-free usage analytics
 
-The integration supports Google Analytics page views, lesson opens, and navigation clicks after a visitor chooses Allow analytics. Visitors never need accounts. Knowledge-check answers, search text, and query strings are not sent. Advertising personalization and Google Signals are disabled.
+Google Analytics has been removed. The optional GoatCounter adapter counts visits by page and navigation clicks, with no popup or browser tracking storage. The footer links to a privacy disclosure. It respects Do Not Track and Global Privacy Control; answers, search text, query strings, and referrers are not sent. Original lesson runtime files are untouched.
 
-The Pages workflow sets `NEXT_PUBLIC_GA_MEASUREMENT_ID` to the public website stream ID `G-T59HWNSWW6`. Leave it unset to disable analytics entirely. Enhanced Measurement is disabled on that stream; keep it disabled to avoid duplicate history-based page views and automatic form/search collection; the application sends its own events. The owner approved the account terms on December 7, 2026. Deploy with the Pages workflow after configuration.
+Activation is pending the owner's GoatCounter signup. Set `NEXT_PUBLIC_GOATCOUNTER_ENDPOINT` in `.github/workflows/pages.yml` to the issued `https://ACCOUNT.goatcounter.com/count` endpoint. An empty value disables analytics entirely. Keep the dashboard private and individual-pageview storage disabled. Disable unnecessary location/device data in GoatCounter settings. Counts are estimates, not identified people. Direct standalone module pages do not load the website analytics adapter.
 
-Visitor counts are estimates and omit declined consent, blocked requests, Do Not Track, and Global Privacy Control. Direct standalone module pages do not load the website analytics integration.
-
-Owner dashboard: https://analytics.google.com/analytics/web/#/a418785073p567671632/reports/intelligenthome
+Run analytics regression tests with `pnpm exec vitest run`.
