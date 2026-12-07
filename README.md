@@ -37,7 +37,7 @@ pnpm build
 
 ## Public website
 
-https://bolind8.github.io/brainbeeprep-learn/
+https://brainbeeprep.github.io/brainbeeprep-learn/
 
 GitHub Pages builds and publishes this learning-only site through `.github/workflows/pages.yml` whenever `main` changes. The deployment exports static HTML with the repository path prefix; embedded lessons and artwork retain their original relative paths. Local development continues at the root path with `pnpm dev --port 3001`.
 
