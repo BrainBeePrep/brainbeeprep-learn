@@ -1,0 +1,4 @@
+/* Website presentation only: preserve original artwork and interactions. */
+html, body { background: #fff !important; }
+.mast { display: none !important; }
+.footer { display: none !important; }
