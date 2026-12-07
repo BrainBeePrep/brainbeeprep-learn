@@ -14,3 +14,8 @@ Verified December 7, 2026.
 - Original website source, public assets, and documentation remain unchanged, verified against a before/after hash manifest.
 
 These checks are a migration regression review, not scientific certification or an exhaustive retest of every animation state and every question. The source runtime logic is unchanged. GitHub publication includes runtime files only; editable source archives and internal audits remain outside this public repository.
+
+## Browser-console limitation
+
+The sidebar browser reported an unattributed MutationObserver.observe error on embedded lesson pages. It was absent on a fresh homepage and reproduced after opening an iframe lesson. No MutationObserver calls exist in the application source or imported lesson runtime. The tested lesson rendering and controls worked, but the error's origin was not isolated; this review does not claim a clean browser console.
+
