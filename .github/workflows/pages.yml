@@ -25,7 +25,7 @@ jobs:
         run: pnpm build
         env:
           GITHUB_PAGES: 'true'
-          NEXT_PUBLIC_GOATCOUNTER_ENDPOINT: '' # Set after the owner finishes account signup.
+          NEXT_PUBLIC_GOATCOUNTER_ENDPOINT: 'https://brainbeeprep-learn.goatcounter.com/count'
       - uses: actions/upload-pages-artifact@v4
         with:
           path: out
