@@ -48,6 +48,6 @@ To reproduce the Pages build, set `GITHUB_PAGES=true` and run `pnpm build`. The 
 
 Google Analytics has been removed. The optional GoatCounter adapter counts visits by page and navigation clicks, with no popup or browser tracking storage. The footer links to a privacy disclosure. It respects Do Not Track and Global Privacy Control; answers, search text, query strings, and referrers are not sent. Original lesson runtime files are untouched.
 
-Activation is pending the owner's GoatCounter signup. Set `NEXT_PUBLIC_GOATCOUNTER_ENDPOINT` in `.github/workflows/pages.yml` to the issued `https://ACCOUNT.goatcounter.com/count` endpoint. An empty value disables analytics entirely. Keep the dashboard private and individual-pageview storage disabled. Disable unnecessary location/device data in GoatCounter settings. Counts are estimates, not identified people. Direct standalone module pages do not load the website analytics adapter.
+The owner created the GoatCounter account. The production endpoint is https://brainbeeprep-learn.goatcounter.com/count. Configure `NEXT_PUBLIC_GOATCOUNTER_ENDPOINT` in `.github/workflows/pages.yml` to the issued `https://ACCOUNT.goatcounter.com/count` endpoint. An empty value disables analytics entirely. Keep the dashboard private and individual-pageview storage disabled. Disable unnecessary location/device data in GoatCounter settings. Counts are estimates, not identified people. Direct standalone module pages do not load the website analytics adapter.
 
 Run analytics regression tests with `pnpm exec vitest run`.
