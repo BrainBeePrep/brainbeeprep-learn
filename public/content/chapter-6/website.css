@@ -1,0 +1,5 @@
+/* Platform presentation; original source runtime retained. */
+html, body { background: #fff !important; }
+.mast, .footer, .rail, .mobile-nav, .pager { display: none !important; }
+.layout { display: block !important; max-width: 1180px; margin-inline: auto; }
+.content { min-width: 0; width: 100%; }
