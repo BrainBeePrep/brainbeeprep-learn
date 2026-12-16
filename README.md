@@ -1,8 +1,10 @@
 # BrainBeePrep Learn
 
-An independent learning-only edition of BrainBeePrep, with 17 interactive neuroscience modules:
+An independent learning-only edition of BrainBeePrep, with 28 interactive neuroscience modules:
 
 - Chapter 1 — Brain Basics (6 modules)
+- Chapter 2 - Senses & Perception (6 modules)
+- Chapter 3 - Movement (5 modules)
 - Chapter 5 — Thinking, Planning & Language (5 modules)
 - Chapter 6 — The Developing Brain (6 modules)
 
@@ -51,3 +53,7 @@ Google Analytics has been removed. The optional GoatCounter adapter counts visit
 The owner created the GoatCounter account. The production endpoint is https://brainbeeprep-learn.goatcounter.com/count. Configure `NEXT_PUBLIC_GOATCOUNTER_ENDPOINT` in `.github/workflows/pages.yml` to the issued `https://ACCOUNT.goatcounter.com/count` endpoint. An empty value disables analytics entirely. Keep the dashboard private and individual-pageview storage disabled. Disable unnecessary location/device data in GoatCounter settings. Counts are estimates, not identified people. Direct standalone module pages do not load the website analytics adapter.
 
 Run analytics regression tests with `pnpm exec vitest run`.
+
+## Chapters 2 and 3, December 16, 2026
+
+NeuroScope v1.0 RC4. Original HTML checksums verified against the release record. Editable archive retained outside this repository. Extracted embedded artwork without recompression, selected modules by hash, hid duplicate navigation and omitted standalone question banks. Verified all routes at 375 and 1280 pixels, exercised 16 players and checked both feedback branches on 25 checks. Detailed visual review of every animation frame remains open.
