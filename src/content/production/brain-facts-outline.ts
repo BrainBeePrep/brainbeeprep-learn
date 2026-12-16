@@ -39,6 +39,6 @@ export const brainFactsOutlineSections = [
 export const brainFactsTopics: Topic[] = brainFactsChapters.map((chapter) => ({
   id: chapter.id,
   title: chapter.title,
-  description: chapter.chapter === 5 ? "Five interactive modules covering mental representations, language, executive function, decision-making, and social cognition." : (chapter.chapter === 1 || chapter.chapter === 6) ? "Six interactive modules with illustrated lessons, step-by-step animations, and knowledge checks." : `Chapter ${chapter.chapter} begins on page ${chapter.page} in the supplied edition. Lesson material is being prepared.`,
+  description: chapter.chapter === 2 ? "Explore vision, hearing, taste, smell, touch and pain in six interactive modules." : chapter.chapter === 3 ? "Follow movement from muscles and reflexes to motor control and learning in five interactive modules." : chapter.chapter === 5 ? "Five interactive modules covering mental representations, language, executive function, decision-making, and social cognition." : (chapter.chapter === 1 || chapter.chapter === 6) ? "Six interactive modules with illustrated lessons, step-by-step animations, and knowledge checks." : `Chapter ${chapter.chapter} begins on page ${chapter.page} in the supplied edition. Lesson material is being prepared.`,
   order: chapter.chapter,
 }));
